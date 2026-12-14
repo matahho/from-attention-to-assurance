@@ -30,3 +30,6 @@ __pycache__/
 *.png
 *.jpg
 *.svg
+
+# Workflow diagrams used by the README
+!docs/*.svg
